@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Movie Catalog</string>
+    <string name="movie_catalog">Movie Catalog</string>
+    <string name="add_movie">Add Movie</string>
+    <string name="edit_movie">Edit Movie</string>
+    <string name="movie_details">Movie Details</string>
+    <string name="search_hint">Search movies by title, genre...</string>
+    <string name="title">Movie Title</string>
+    <string name="genre">Genre / Category</string>
+    <string name="rating">Rating (0.0 - 5.0)</string>
+    <string name="year">Release Year</string>
+    <string name="director">Director</string>
+    <string name="description">Description / Synopsis</string>
+    <string name="trailer_url">Trailer / Web URL</string>
+    <string name="save">Save Movie</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="watch_trailer">Watch Trailer</string>
+    <string name="share_movie">Share Movie</string>
+    <string name="confirm_delete">Are you sure you want to delete this movie?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="movie_added">Movie added successfully</string>
+    <string name="movie_updated">Movie updated successfully</string>
+    <string name="movie_deleted">Movie deleted successfully</string>
+    <string name="layout_switched_grid">Switched to Grid View</string>
+    <string name="layout_switched_list">Switched to List View</string>
+    <string name="empty_list">No movies found. Tap + to add one!</string>
+</resources>
